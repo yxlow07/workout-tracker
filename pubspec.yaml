@@ -1,0 +1,52 @@
+name: workout_tracker
+description: "A Flutter workout tracker app with Clean Architecture."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.5
+  
+  # Navigation
+  go_router: ^17.0.0
+  
+  # Firebase
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  
+  # Local Storage
+  hive_flutter: ^1.1.0
+  
+  # Code Generation
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+  
+  # UI/UX
+  google_fonts: ^6.2.1
+  
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  dartz: ^0.10.1
+  get_it: 9.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  
+  # Code Generation
+  build_runner: ^2.4.12
+  freezed: ^3.2.3
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true

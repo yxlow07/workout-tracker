@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1012885168766",
+    "project_id": "workout-tracker-ccdad",
+    "storage_bucket": "workout-tracker-ccdad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1012885168766:android:3447ff7926362210c22e2f",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMQfNgWEnlC47KBinivuqT6JK1QRRvDQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1012885168766:android:073b70f75d7882d3c22e2f",
+        "android_client_info": {
+          "package_name": "com.example.workout_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMQfNgWEnlC47KBinivuqT6JK1QRRvDQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
